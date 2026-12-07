@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7f6">
+<title>For Ani, With All My Love ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#bd7183;--rose-deep:#87495b;--ink:#49363b;--muted:#8b7379;--paper:#fffaf8;--blush:#f7e7e8;--line:#ead5d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}button{font:inherit}
+a{color:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:70px 22px;background:radial-gradient(ellipse at 12% 18%,#f2d7dc 0,transparent 37%),radial-gradient(ellipse at 88% 82%,#f4dfe0 0,transparent 35%),linear-gradient(145deg,#fffaf8,#fbeded)}
+.hero:before,.hero:after{content:"✧";position:absolute;color:#bd718344;font-size:clamp(130px,24vw,280px);font-weight:200}.hero:before{top:-50px;left:-28px}.hero:after{right:-20px;bottom:-95px}
+.hero-inner{position:relative;z-index:1;max-width:760px}.overline,.kicker{font-size:10px;letter-spacing:.27em;text-transform:uppercase;color:var(--rose-deep);font-weight:600}.tiny-heart{color:var(--rose);font-size:22px;margin:24px 0 12px}.hero h1{font:500 clamp(62px,12vw,118px)/.9 "Cormorant Garamond",serif;letter-spacing:-.035em;color:#754354;margin:18px 0}.hero h1 em{font-weight:400;color:var(--rose);display:block;font-style:italic}.hero-copy{max-width:520px;margin:25px auto 0;color:var(--muted);font:italic 21px/1.55 "Cormorant Garamond",serif}.hero-note{font-size:10px;letter-spacing:.22em;color:#a7858d;margin-top:38px}
+.cta{border:1px solid var(--rose-deep);border-radius:99px;padding:14px 25px;background:var(--rose-deep);color:#fff;cursor:pointer;margin-top:32px;transition:.25s;box-shadow:0 10px 25px #87495b20}.cta:hover{transform:translateY(-2px);background:#6f394a}
+section{padding:100px 22px}.container{max-width:1020px;margin:auto}.center{text-align:center}.kicker{color:var(--rose)}h2{font:500 clamp(40px,7vw,67px)/1 "Cormorant Garamond",serif;color:#754354;margin:17px 0 18px}.lead{max-width:620px;margin:0 auto 42px;color:var(--muted);font:italic 20px/1.55 "Cormorant Garamond",serif}
+.story{background:#fff}.story-panel{max-width:780px;margin:auto;padding:clamp(30px,7vw,75px);border:1px solid var(--line);background:linear-gradient(135deg,#fffdfb,#fff5f5);text-align:center;position:relative}.story-panel:before{content:"“";font:100px/1 "Cormorant Garamond",serif;color:#d8a5af;display:block;height:55px}.story-panel p{font:italic clamp(23px,3.2vw,31px)/1.55 "Cormorant Garamond",serif;color:#76545d;margin:0}.story-panel .years{font:500 13px "DM Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-deep);margin-top:28px}
+.gallery{background:#fff8f6}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.photo-card{padding:0;border:0;background:#f0dfe1;position:relative;overflow:hidden;cursor:pointer;aspect-ratio:3/4;border-radius:4px;box-shadow:0 8px 24px #5b394010}.photo-card:nth-child(3n+2){transform:translateY(22px)}.photo-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}.photo-card:hover img{transform:scale(1.055)}.photo-number{position:absolute;bottom:0;left:0;right:0;padding:22px 12px 12px;text-align:left;color:white;font-size:9px;letter-spacing:.2em;background:linear-gradient(transparent,#25171a99)}
+.reasons{background:#fff}.reason-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:850px;margin:auto}.reason{border:1px solid var(--line);padding:25px 27px;background:#fffafa}.reason .num{font-size:10px;letter-spacing:.2em;color:var(--rose)}.reason h3{font:500 27px "Cormorant Garamond",serif;color:#754354;margin:9px 0}.reason p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.letter{background:linear-gradient(135deg,#f8e9e9,#fff8f5)}.letter-paper{max-width:740px;margin:auto;padding:clamp(32px,7vw,72px);background:#fffdfa;box-shadow:0 18px 60px #68414a12;position:relative}.letter-paper:before{content:"";position:absolute;inset:13px;border:1px solid #f0dfe1;pointer-events:none}.letter-paper p{position:relative;font:19px/1.85 "Cormorant Garamond",serif;color:#765c63}.letter-paper .dear{font:italic 31px "Cormorant Garamond",serif;color:#87495b}.letter-paper .sign{font:italic 29px "Cormorant Garamond",serif;color:#87495b}
+.proposal{background:#fff;text-align:center}.proposal-box{max-width:700px;margin:auto;padding:clamp(30px,6vw,60px) 24px;border:1px solid var(--line);background:linear-gradient(145deg,#fffafa,#fff3f4)}.proposal-box .ornament{font-size:30px;color:var(--rose)}.proposal-box p{font:italic 24px/1.6 "Cormorant Garamond",serif;color:#76545d;max-width:520px;margin:18px auto}.reveal{display:none;max-width:530px;margin:25px auto 0;font:italic 28px/1.5 "Cormorant Garamond",serif;color:#87495b}.reveal.visible{display:block;animation:appear .8s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:42px 20px;background:#fff8f6;color:#a1848d;font:italic 18px "Cormorant Garamond",serif}
+.lightbox{position:fixed;inset:0;background:#1d1218ed;z-index:10;display:none;place-items:center;padding:22px}.lightbox.open{display:grid}.lightbox img{max-width:min(92vw,900px);max-height:86vh;object-fit:contain}.lightbox button{position:absolute;top:20px;right:22px;border:1px solid #ffffff70;background:#ffffff18;color:white;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
+@media(max-width:760px){section{padding:76px 18px}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}.photo-card:nth-child(3n+2){transform:none}.reason-grid{grid-template-columns:1fr}.hero h1{font-size:76px}.lead{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="overline">A little world, made just for you</div>
+  <div class="tiny-heart">♡</div>
+  <h1>Happy Birthday,<em>Ani</em></h1>
+  <p class="hero-copy">To my Baby, my favourite person, and the love of my life.</p>
+  <button class="cta" onclick="document.querySelector('#our-story').scrollIntoView({behavior:'smooth'})">Come see what I made for you&nbsp; ↓</button>
+  <div class="hero-note">TWELVE YEARS · A MILLION MEMORIES · ALWAYS US</div>
+ </div>
+</header>
+
+<section class="story" id="our-story">
+ <div class="container center">
+  <div class="kicker">Our story</div>
+  <h2>Twelve years of us</h2>
+  <p class="lead">Through every season, every high and every low — I would still choose you.</p>
+  <div class="story-panel">
+   <p>Twelve years. So many memories, so many chapters, and a love that has stayed through all the ups and downs. We have grown, learned, laughed, and held on to each other. If these twelve years have taught me anything, it is that home isn't a place — it's being with you.</p>
+   <div class="years">12 years down · Forever to go</div>
+  </div>
+ </div>
+</section>
+
+<section class="gallery">
+ <div class="container center">
+  <div class="kicker">Little pieces of forever</div>
+  <h2>Us, in a thousand little moments</h2>
+  <p class="lead">Every picture holds a memory. Every memory makes me grateful that it's you and me.</p>
+  <div class="gallery-grid">
+      <button class="photo-card" type="button" data-full="photos/memory-1.jpg" aria-label="Open memory 1">
+        <img src="photos/memory-1.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 01</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-2.jpg" aria-label="Open memory 2">
+        <img src="photos/memory-2.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 02</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-3.jpg" aria-label="Open memory 3">
+        <img src="photos/memory-3.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 03</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-4.jpg" aria-label="Open memory 4">
+        <img src="photos/memory-4.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 04</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-5.jpg" aria-label="Open memory 5">
+        <img src="photos/memory-5.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 05</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-6.jpg" aria-label="Open memory 6">
+        <img src="photos/memory-6.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 06</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-7.jpg" aria-label="Open memory 7">
+        <img src="photos/memory-7.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 07</span>
+      </button>
+      <button class="photo-card" type="button" data-full="photos/memory-8.jpg" aria-label="Open memory 8">
+        <img src="photos/memory-8.jpg" alt="A favourite memory of Ani and her love" loading="lazy">
+        <span class="photo-number">MEMORY 08</span>
+      </button>
+  </div>
+ </div>
+</section>
+
+<section class="reasons">
+ <div class="container center">
+  <div class="kicker">A few things I adore</div>
+  <h2>Why it's always you</h2>
+  <p class="lead">I could write a thousand reasons. Here are just a few.</p>
+  <div class="reason-grid">
+   <article class="reason"><div class="num">01 / ALWAYS</div><h3>Your heart</h3><p>The person you are, the love you give, and the way you make life feel warmer.</p></article>
+   <article class="reason"><div class="num">02 / EVERY DAY</div><h3>Your friendship</h3><p>You're not just my love. You're my best friend, my favourite person, and my safe place.</p></article>
+   <article class="reason"><div class="num">03 / ALL THE LITTLE THINGS</div><h3>Your magic</h3><p>Your smile, your quirks, our silly moments — all the little things that are so completely you.</p></article>
+   <article class="reason"><div class="num">04 / FOREVER</div><h3>Our us</h3><p>After twelve years and every twist along the way, I still want every tomorrow with you.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="letter">
+ <div class="container center">
+  <div class="kicker">From my heart to yours</div>
+  <h2>A letter for my Baby</h2>
+  <p class="lead">Some things deserve more than a text message.</p>
+  <div class="letter-paper" style="text-align:left">
+   <p class="dear">My dearest Ani,</p>
+   <p>Happy birthday, Baby. ❤️</p>
+   <p>When I think about us, I think about these twelve years — everything we've been through, every up and down, every laugh, every difficult moment, and every time we found our way back to each other. Thank you for staying, for growing with me, and for making this journey ours.</p>
+   <p>You are the love of my life, my best friend, my favourite person. I hope this year brings you all the happiness you deserve, all the dreams you've been working towards, and countless reasons to smile. I hope I get to stand beside you through all of it.</p>
+   <p>I don't just want more memories with you. I want the ordinary days, the big adventures, the quiet evenings, and all the little moments in between. I want to keep choosing you, and I want us to keep choosing each other.</p>
+   <p>You are my person, Ani. I will love you till the end of my days and beyond.</p>
+   <p class="sign">All my love, always. ♡</p>
+  </div>
+ </div>
+</section>
+
+<section class="proposal">
+ <div class="container">
+  <div class="kicker">And one little dream for our future</div>
+  <h2>My favourite forever</h2>
+  <div class="proposal-box">
+   <div class="ornament">♡ &nbsp; ✧ &nbsp; ♡</div>
+   <p>We've spent twelve beautiful years making a life in memories. And if I get to wish for anything more, it's that one day I get to call you my wife — and keep doing life with you, side by side, forever.</p>
+   <button class="cta" onclick="document.getElementById('final-note').classList.toggle('visible')">One last thing, Baby…</button>
+   <div class="reveal" id="final-note">You are my once-in-a-lifetime kind of love. Happy birthday, Ani. Here's to our next chapter — and all the ones after that. I love you, endlessly. ❤️</div>
+  </div>
+ </div>
+</section>
+<footer>Made with all my love, for Ani · Always and beyond ♡</footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+ <button type="button" aria-label="Close photo" onclick="closePhoto()">×</button>
+ <img id="lightbox-image" src="" alt="A memory together">
+</div>
+<script>
+const lightbox=document.getElementById('lightbox');
+document.querySelectorAll('.photo-card').forEach(card=>card.addEventListener('click',()=>{
+ document.getElementById('lightbox-image').src=card.dataset.full;
+ lightbox.classList.add('open');
+}));
+function closePhoto(){lightbox.classList.remove('open');document.getElementById('lightbox-image').src='';}
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closePhoto()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+</script>
+</body></html>
